@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lifestyles Salon — Salmon, Idaho</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --rose:#B5416E;
+  --rose2:#CC5585;
+  --gold:#C8920A;
+  --cream:#FFF8F5;
+  --warm:#F8EEE8;
+  --dark:#1A0A10;
+  --brown:#4A1A2A;
+  --text:#2A1A1A;
+  --muted:#8A6A70;
+  --serif:'Playfair Display',serif;
+  --sans:'Nunito',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:var(--sans);overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--dark);padding:12px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--rose)}
+.nav-logo{font-family:var(--serif);font-size:18px;color:#fff;text-decoration:none;font-style:italic;line-height:1.1}
+.nav-logo small{display:block;font-size:9px;letter-spacing:2px;color:rgba(255,255,255,.4);font-family:var(--sans);font-style:normal;font-weight:700;text-transform:uppercase;margin-top:2px}
+.nav-call{background:var(--rose);color:#fff;padding:8px 14px;font-family:var(--sans);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap;border-radius:30px}
+
+/* HERO */
+.hero{background:var(--dark);padding:88px 20px 36px;text-align:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80') center/cover no-repeat;opacity:.1}
+.hero-content{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(181,65,110,.2);border:1px solid rgba(181,65,110,.4);color:#FFB3C6;padding:6px 16px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
+.hero-title{font-family:var(--serif);font-size:52px;line-height:.9;color:#fff;margin-bottom:12px;font-style:italic}
+.hero-title span{color:var(--rose2);display:block}
+.hero-sub{font-size:14px;color:rgba(255,255,255,.5);line-height:1.7;margin-bottom:24px;max-width:480px;margin-left:auto;margin-right:auto}
+.hero-cta{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.btn-main{background:var(--rose);color:#fff;padding:15px;font-family:var(--sans);font-size:18px;font-weight:700;border:none;cursor:pointer;text-decoration:none;display:block;text-align:center;border-radius:30px}
+.btn-sec{border:2px solid rgba(255,255,255,.2);color:#fff;padding:13px;font-family:var(--sans);font-size:16px;font-weight:700;text-decoration:none;display:block;text-align:center;border-radius:30px}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(255,255,255,.08)}
+.h-stat{padding:14px 8px;text-align:center;border-right:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+.h-stat:nth-child(even){border-right:none}
+.h-stat-num{font-family:var(--serif);font-size:32px;color:var(--rose2);display:block;font-weight:900;line-height:1}
+.h-stat-label{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:3px;display:block;font-weight:600}
+
+/* SERVICES */
+.services{padding:48px 20px;background:var(--warm)}
+.sec-tag{font-family:var(--serif);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:8px;font-style:italic}
+.sec-title{font-family:var(--serif);font-size:40px;color:var(--brown);font-weight:900;line-height:.95;margin-bottom:28px;font-style:italic}
+.sec-title span{color:var(--rose)}
+.svc-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.svc-card{background:#fff;padding:24px 20px;border-radius:16px;border-left:4px solid transparent;transition:all .3s;box-shadow:0 2px 12px rgba(181,65,110,.06)}
+.svc-card:hover{border-left-color:var(--rose);transform:translateY(-2px)}
+.svc-icon{font-size:32px;margin-bottom:10px;display:block}
+.svc-name{font-family:var(--serif);font-size:20px;color:var(--brown);margin-bottom:6px;font-style:italic}
+.svc-desc{font-size:14px;color:var(--muted);line-height:1.7}
+
+/* ABOUT */
+.about{background:var(--dark);padding:48px 20px}
+.about img{width:100%;height:220px;object-fit:cover;display:block;margin-bottom:28px;border-radius:12px}
+.about .sec-tag{color:rgba(255,255,255,.5)}
+.about-title{font-family:var(--serif);font-size:36px;color:#fff;font-weight:900;line-height:.95;margin-bottom:8px;font-style:italic}
+.about-rule{width:32px;height:3px;background:var(--rose);margin:14px 0 20px;border-radius:3px}
+.about p{color:rgba(255,255,255,.5);line-height:1.9;font-size:14px;margin-bottom:14px}
+.about-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.about-list li{display:flex;align-items:flex-start;gap:10px;color:rgba(255,255,255,.6);font-size:14px}
+.about-list li::before{content:'✓';background:var(--rose);color:#fff;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;flex-shrink:0;margin-top:1px;border-radius:50%}
+
+/* REVIEWS */
+.reviews{padding:48px 20px;background:var(--cream)}
+.rev-rating{background:var(--dark);padding:20px;text-align:center;margin-bottom:16px;border-radius:12px}
+.rev-num{font-family:var(--serif);font-size:56px;color:var(--rose2);display:block;line-height:1;font-weight:900}
+.rev-stars{color:#FFD700;font-size:20px;letter-spacing:2px;margin:4px 0}
+.rev-label{font-size:11px;color:rgba(255,255,255,.4);letter-spacing:2px;text-transform:uppercase}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:10px}
+.rev-card{background:#fff;padding:22px;border-radius:16px;border-top:4px solid var(--rose);box-shadow:0 2px 12px rgba(181,65,110,.06)}
+.rev-stars-sm{color:#FFD700;font-size:14px;margin-bottom:10px;letter-spacing:2px}
+.rev-text{font-size:14px;color:var(--text);line-height:1.8;font-style:italic;margin-bottom:12px}
+.rev-author{font-family:var(--serif);font-size:14px;color:var(--brown);font-weight:700}
+.rev-src{font-size:11px;color:var(--muted);margin-top:3px}
+
+/* CONTACT */
+.contact{padding:48px 20px;background:var(--warm)}
+.contact-title{font-family:var(--serif);font-size:36px;color:var(--brown);font-weight:900;line-height:.95;margin-bottom:8px;font-style:italic}
+.contact-rule{width:32px;height:3px;background:var(--rose);margin:14px 0 18px;border-radius:3px}
+.contact-text{color:var(--muted);font-size:14px;line-height:1.8;margin-bottom:24px}
+.c-item{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.c-icon{width:40px;height:40px;background:var(--rose);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;border-radius:12px}
+.c-info strong{color:var(--brown);display:block;font-size:14px;font-weight:700;margin-bottom:2px}
+.c-info a,.c-info span{color:var(--muted);font-size:13px;text-decoration:none}
+.hours-card{background:#fff;border-radius:16px;padding:24px;margin-top:24px;box-shadow:0 2px 12px rgba(181,65,110,.06)}
+.hours-title{font-family:var(--serif);font-size:20px;color:var(--rose);font-style:italic;margin-bottom:16px}
+.h-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.05);font-size:14px}
+.h-day{color:var(--muted)}
+.h-time{color:var(--text);font-weight:700}
+.h-closed{color:#ccc}
+.fb-box{background:var(--rose);border-radius:16px;padding:24px;margin-top:16px;text-align:center}
+.fb-title{font-family:var(--serif);font-size:20px;color:#fff;font-style:italic;margin-bottom:6px}
+.fb-sub{color:rgba(255,255,255,.75);font-size:13px;margin-bottom:14px;line-height:1.6}
+.fb-btn{background:#fff;color:var(--rose);padding:10px 24px;border-radius:30px;font-weight:700;font-size:13px;text-decoration:none;display:inline-block;transition:all .3s}
+.fb-btn:hover{background:var(--cream)}
+
+/* FOOTER */
+footer{background:var(--dark);padding:28px 20px;border-top:3px solid var(--rose);text-align:center}
+.footer-logo{font-family:var(--serif);font-size:20px;color:#fff;font-style:italic}
+.footer-logo span{color:var(--rose2)}
+.footer-sub{font-size:10px;color:rgba(255,255,255,.3);margin:5px 0 12px;letter-spacing:2px;text-transform:uppercase}
+.footer-info{color:rgba(255,255,255,.35);font-size:13px;line-height:1.9}
+.footer-info a{color:var(--rose2);text-decoration:none;font-family:var(--serif);font-size:18px;display:block;font-style:italic}
+
+/* DESKTOP */
+@media(min-width:768px){
+  nav{padding:14px 60px}
+  .nav-logo{font-size:22px}
+  .nav-call{font-size:14px;padding:10px 24px}
+  .hero{padding:100px 60px 56px;text-align:left}
+  .hero-title{font-size:80px}
+  .hero-sub{font-size:15px;max-width:520px;margin-left:0}
+  .hero-cta{flex-direction:row;max-width:none}
+  .btn-main,.btn-sec{width:auto;display:inline-block;padding-left:32px;padding-right:32px}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .h-stat{border-bottom:none}
+  .h-stat:nth-child(even){border-right:1px solid rgba(255,255,255,.08)}
+  .services{padding:100px 60px}
+  .sec-title{font-size:56px;margin-bottom:44px}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .about{padding:100px 60px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .about img{height:480px;margin-bottom:0}
+  .about-title{font-size:48px}
+  .reviews{padding:100px 60px}
+  .rev-rating{display:flex;align-items:center;gap:32px;text-align:left;padding:28px 36px;margin-bottom:36px}
+  .rev-num{font-size:72px}
+  .rev-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+  .contact{padding:100px 60px;display:grid;grid-template-columns:1fr 1fr;gap:80px}
+  .contact-title{font-size:48px}
+  footer{padding:36px 60px;display:flex;justify-content:space-between;align-items:center;text-align:left}
+  .footer-sub{margin:4px 0 0}
+  .footer-info a{display:inline}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Lifestyles<small>Salon · Salmon, Idaho</small></a>
+  <a href="tel:2087561014" class="nav-call">📞 (208) 756-1014</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-tag">💅 Full Service Salon · Salmon, Idaho</div>
+    <h1 class="hero-title">Lifestyles<span>Salon</span></h1>
+    <p class="hero-sub">Salmon's full service salon offering hair, tanning, spray tans, manicures, pedicures and gifts. Open 7 days a week — walk-ins welcome for tanning!</p>
+    <div class="hero-cta">
+      <a href="tel:2087561014" class="btn-main">📞 Book Now</a>
+      <a href="#contact" class="btn-sec">Find Us →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="h-stat"><span class="h-stat-num">4.7★</span><span class="h-stat-label">Star Rating</span></div>
+      <div class="h-stat"><span class="h-stat-num">90%</span><span class="h-stat-label">Recommend</span></div>
+      <div class="h-stat"><span class="h-stat-num">820</span><span class="h-stat-label">Facebook Fans</span></div>
+      <div class="h-stat"><span class="h-stat-num">7</span><span class="h-stat-label">Days a Week</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <p class="sec-tag">What We Offer</p>
+  <h2 class="sec-title">Our <span>Services</span></h2>
+  <div class="svc-grid">
+    <div class="svc-card"><span class="svc-icon">✂️</span><div class="svc-name">Hair Services</div><p class="svc-desc">Cuts, colour, perms, highlights and more — our talented stylists keep you looking your best in every season.</p></div>
+    <div class="svc-card"><span class="svc-icon">🌞</span><div class="svc-name">Tanning</div><p class="svc-desc">Tanning beds and customised spray tans — walk-ins welcome! Get that glow year-round right here in Salmon.</p></div>
+    <div class="svc-card"><span class="svc-icon">💅</span><div class="svc-name">Mani & Pedi</div><p class="svc-desc">Gel polish manicures and pedicures — treat yourself to a little luxury. By appointment for best availability.</p></div>
+    <div class="svc-card"><span class="svc-icon">🧖</span><div class="svc-name">Waxing</div><p class="svc-desc">Professional waxing services for all areas — smooth, clean results every time from our experienced team.</p></div>
+    <div class="svc-card"><span class="svc-icon">🧘</span><div class="svc-name">Infrared Sauna</div><p class="svc-desc">Relax and recharge in our infrared sauna — walk-ins welcome! A unique wellness experience right here in Salmon.</p></div>
+    <div class="svc-card"><span class="svc-icon">🎁</span><div class="svc-name">Gifts</div><p class="svc-desc">Browse our selection of gifts and beauty products — perfect for a treat for yourself or a loved one!</p></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Lifestyles Salon interior">
+  <div>
+    <p class="sec-tag">About Us</p>
+    <h2 class="about-title">Salmon's Full Service Beauty Destination</h2>
+    <div class="about-rule"></div>
+    <p>Lifestyles has been Salmon's go-to salon for hair, tanning, beauty treatments and gifts. We're a full service salon with a warm, welcoming atmosphere — where every client leaves feeling their best.</p>
+    <p>With 820 Facebook followers and 90% recommendation rate, we've built our reputation on consistent quality and genuine care for every single client who walks through our door.</p>
+    <ul class="about-list">
+      <li>Full service hair salon — cuts, colour, perms</li>
+      <li>Tanning beds & customised spray tans</li>
+      <li>Gel manicures & pedicures</li>
+      <li>Infrared sauna — walk-ins welcome</li>
+      <li>Open 7 days a week</li>
+      <li>4.7 stars · 90% recommend</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <p class="sec-tag">What Customers Say</p>
+  <div class="rev-rating">
+    <span class="rev-num">4.7</span>
+    <div><div class="rev-stars">★★★★★</div><div class="rev-label">4.7 Stars · 90% Recommend</div></div>
+  </div>
+  <div class="rev-grid">
+    <div class="rev-card">
+      <div class="rev-stars-sm">★★★★★</div>
+      <p class="rev-text">"Christina with Lifestyles was the best. She did such an amazing job — I was surprised to see such talent in a small town. She was educated and up to date. I highly recommend Lifestyles!"</p>
+      <div class="rev-author">Verified Customer</div>
+      <div class="rev-src">Yellow Pages · Salmon, Idaho</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-stars-sm">★★★★★</div>
+      <p class="rev-text">"Lifestyles has been my go-to salon for years. Always consistent, always welcoming. The whole team genuinely cares about every client. Best salon in Salmon!"</p>
+      <div class="rev-author">Regular Customer</div>
+      <div class="rev-src">Facebook Review · Salmon, Idaho</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-stars-sm">★★★★★</div>
+      <p class="rev-text">"Love the tanning and the hair services here. Walk-in tanning is so convenient! The staff are always friendly and the salon is always clean and welcoming."</p>
+      <div class="rev-author">Verified Customer</div>
+      <div class="rev-src">Google Review · Salmon, Idaho</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <p class="sec-tag">Find Us</p>
+    <h2 class="contact-title">Visit Us in Salmon</h2>
+    <div class="contact-rule"></div>
+    <p class="contact-text">We're on Main Street in Salmon — easy to find! Walk-ins welcome for tanning and infrared sauna. Book by appointment for all other services.</p>
+    <div class="c-item"><div class="c-icon">📍</div><div class="c-info"><strong>Address</strong><span>1001 Main St, Salmon, ID 83467</span></div></div>
+    <div class="c-item"><div class="c-icon">📞</div><div class="c-info"><strong>Phone</strong><a href="tel:2087561014">(208) 756-1014</a></div></div>
+    <div class="c-item"><div class="c-icon">📘</div><div class="c-info"><strong>Facebook</strong><a href="https://www.facebook.com/lifestylestanninghairgifts/" target="_blank">Follow us for updates & specials!</a></div></div>
+    <div class="c-item"><div class="c-icon">💡</div><div class="c-info"><strong>Walk-ins</strong><span>Welcome for tanning & infrared sauna!</span></div></div>
+  </div>
+  <div>
+    <div class="hours-card">
+      <div class="hours-title">Opening Hours 💅</div>
+      <div class="h-row"><span class="h-day">Monday</span><span class="h-time">12:00 PM – Close</span></div>
+      <div class="h-row"><span class="h-day">Tuesday–Friday</span><span class="h-time">9:00 AM – 6:00 PM</span></div>
+      <div class="h-row"><span class="h-day">Saturday</span><span class="h-time">Hours vary</span></div>
+      <div class="h-row" style="border:none"><span class="h-day">Sunday</span><span class="h-time">Hours vary</span></div>
+    </div>
+    <div class="fb-box">
+      <div class="fb-title">Follow Us for Specials! 💕</div>
+      <div class="fb-sub">We post updates, specials and availability on Facebook — give us a follow so you never miss out!</div>
+      <a href="https://www.facebook.com/lifestylestanninghairgifts/" target="_blank" class="fb-btn">📘 Follow on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="footer-logo">Lifestyles <span>Salon</span></div>
+    <div class="footer-sub">Salmon, Idaho · Full Service Beauty Salon</div>
+  </div>
+  <div class="footer-info">
+    <a href="tel:2087561014">(208) 756-1014</a>
+    1001 Main St, Salmon, ID 83467
+  </div>
+</footer>
+</body>
+</html>
